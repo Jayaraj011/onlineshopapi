@@ -1,0 +1,28 @@
+{
+  "Product": [
+    {
+      "id": 1,
+      "image":"https://m.media-amazon.com/images/I/61CGHv6kmWL._SL1500_.jpg",
+      "title": "Headphone",
+      "price": "$350"
+    },
+     {
+      "id": 2,
+      "image":"https://m.media-amazon.com/images/I/61y2VVWcGBL._SL1500_.jpg",
+      "title": "watch",
+      "price": "$250"
+    },
+     {
+      "id": 3,
+      "image":"https://m.media-amazon.com/images/I/71yzJoE7WlL._SL1500_.jpg",
+      "title": "phone",
+      "price": "$450"
+    },
+    {
+       "id": 4,
+      "image":"https://images.unsplash.com/photo-1511499767150-a48a237f0083",
+      "title": "Ac",
+      "price": "$450"
+    }
+  ]
+}
